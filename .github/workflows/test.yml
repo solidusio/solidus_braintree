@@ -36,7 +36,7 @@ jobs:
       BRAINTREE_PAYPAL_PAYEE_EMAIL: ${{ secrets.BRAINTREE_PAYPAL_PAYEE_EMAIL }}
     services:
       postgres:
-        image: postgres:16
+        image: postgres:18
         env:
           POSTGRES_HOST_AUTH_METHOD: trust
         options: >-
