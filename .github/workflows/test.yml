@@ -22,7 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        rails_version: ["8.1", "8.0", "7.2"]
+        rails_version: ["8.1", "8.0"]
         ruby_version: ["3.4", "4.0"]
         solidus_branch: ["v4.6", "v4.7", "v4.8"]
         database: ["postgresql", "mysql", "sqlite"]
