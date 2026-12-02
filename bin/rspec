@@ -17,7 +17,7 @@ if [ $# -eq 0 ]; then
 fi
 
 cd dummy-app/
-rspec "$@"
+bundle exec rspec "$@"
 exit_status=$?
 cd -
 exit $exit_status
